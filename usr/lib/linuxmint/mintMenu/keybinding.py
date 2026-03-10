@@ -165,9 +165,11 @@ class KeybindingWidget(Gtk.Box):
     def __init__(self):
         super(KeybindingWidget, self).__init__()
         self.button = Gtk.Button()
-        self.button.set_tooltip_text(_("Click to set a new accelerator key for opening and closing the menu.  ") +
-                                     _("Press Escape or click again to cancel the operation.  ") +
-                                     _("Press Backspace to clear the existing keybinding."))
+        self.button.set_tooltip_text(_(
+            "Click to set a new accelerator key for opening and closing the menu. "
+            "Press Escape or click again to cancel the operation. "
+            "Press Backspace to clear the existing keybinding."
+        ))
         self.button.connect("clicked", self.clicked)
         self.pack_start(self.button, True, True, 0)
 
